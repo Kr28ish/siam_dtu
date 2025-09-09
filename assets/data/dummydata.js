@@ -1,0 +1,435 @@
+import { AiOutlineCalendar } from "react-icons/ai"
+import { TfiRulerPencil } from "react-icons/tfi"
+import { VscFileSubmodule } from "react-icons/vsc"
+import { BiUser } from "react-icons/bi"
+export const showcase=[];
+export const home = [
+  {
+    icon: <AiOutlineCalendar size={25} />,
+    title: "10+ years of market experience",
+  },
+  {
+    icon: <TfiRulerPencil size={25} />,
+    title: "Unique technologies & modern approach ",
+  },
+  {
+    icon: <VscFileSubmodule size={25} />,
+    title: "100+ cuccessful cases in portfolio",
+  },
+  {
+    icon: <BiUser size={25} />,
+    title: "Customer satisfaction is our top priority",
+  },
+]
+
+export const testimonial = [
+  {
+    id:1,
+    name: "Shagun Uppal",
+    cover: "/alumni/1.jpg",
+    // review: "President 2021-22",
+    company: "/company/adobe.jpg",
+  },
+  {
+    id:2,
+    name: `Anirudh Kumar`,
+    cover: `/alumni/2.jpg`,
+    // review: "Vice President 2021-22",
+    company: "/company/hbss.png",
+  },
+  {
+    id:3,
+    name: `Ankita Jain`,
+    cover: `/alumni/3.jpg`,
+    // review: "Vice President 2021-22",
+    company: "/company/intuit.png",
+  },
+  {
+    id:4,
+    name: `Vardhman Jain`,
+    cover: `/alumni/4.jpg`,
+    // review: "Treasurer 2021-22",
+    company: "/company/cgprt.jpg",
+  },
+  {
+    id:5,
+    name: `Abhijit Barua`,
+    cover: `/alumni/5.jpg`,
+    // review: "General Secretary 2021-22",
+    company: "/company/deloitte.jpeg",
+  },
+  {
+    id:6,
+    name: `Nandika Arora`,
+    cover: `/alumni/6.jpg`,
+    // review: "Joint Secretary 2021-22",
+    company: "/company/expedia.webp",
+  },
+  {
+    id:7,
+    name: `Rumit Garg`,
+    cover: `/alumni/7.jpg`,
+    // review: "Head of Operations 2021-22",
+    company: "/company/flipkart.jpg",
+  },
+  {
+    id:8,
+    name: `Jeevika Wadhwa`,
+    cover: `/alumni/8.jpg`,
+    // review: "Head of Mathematics 2021-22",
+    company: "/company/american.webp",
+  },
+  {
+    id:9,
+    name: `Garima Kumari`,
+    cover: `/alumni/9.jpg`,
+    // review: "Member 2021-22",
+    company: "/company/moodys.png",
+  },
+  {
+    id:10,
+    name: `Nikhil Gupta`,
+    cover: `/alumni/10.jpg`,
+    // review: "Member 2021-22",
+    company: "/company/deshaw.jpeg",
+  },
+  {
+    id:11,
+    name: `Priyanshi Sharma`,
+    cover: `/alumni/11.jpg`,
+    // review: "Member 2021-22",
+    company: "/company/amazon.jpg",
+  },
+  {
+    id:12,
+    name: `Rahul Anand`,
+    cover: `/alumni/12.jpg`,
+    // review: "Member 2021-22",
+    company: "/company/rnf.webp",
+  },
+  {
+    id:13,
+    name: "Neha Upadhyay",
+    cover: `/alumni/13.jpg`,
+    // review: "Member 2021-22",
+    company: "/company/escorts.png",
+  },
+  {
+    id:14,
+    name: `Jaskirat Kaur`,
+    cover: `/alumni/14.jpg`,
+    // review: "Content Head 2022-23",
+    company: "/company/amazon.jpg",
+  },
+  {
+    id:15,
+    name: `Aditya Khandelwal`,
+    cover: `/alumni/15.jpg`,
+    // review: "Head of Operations 2022-23",
+    company: "/company/salesforce.webp",
+  },
+  {
+    id:16,
+    name: `Aneesh Panchal`,
+    cover: `/alumni/16.jpg`,
+    // review: "Head of Mathematics 2022-23",
+    company: "/company/iitd.png",
+  },
+  {
+    id:17,
+    name: `Jatin Bansal`,
+    cover: `/alumni/17.jpg`,
+    // review: "Treasurer 2022-23",
+    company: "/company/flipkart.jpg",
+  },
+  {
+    id:18,
+    name: `Abhishek`,
+    cover: `/alumni/18.jpg`,
+    // review: "Vice President 2022-23",
+    company: "/company/ripik.png",
+  },
+  {
+    id:19,
+    name: `Riya Nayak`,
+    cover: `/alumni/19.jpg`,
+    // review: "President 2022-23",
+    company: "/company/microsoft.png",
+  },
+  {
+    id:20,
+    name: `Manpreet Kaur`,
+    cover: `/alumni/20.jpg`,
+    // review: "Secretary 2022-23",
+    company: "/company/mastercard.webp",
+  },
+]
+export const brand = [
+  {
+    id: 1,
+    cover: "../images/l1.svg",
+  },
+  {
+    id: 2,
+    cover: "../images/l2.svg",
+  },
+  {
+    id: 3,
+    cover: "../images/l3.svg",
+  },
+  {
+    id: 4,
+    cover: "../images/l4.svg",
+  },
+  {
+    id: 5,
+    cover: "../images/l5.svg",
+  },
+  {
+    id: 6,
+    cover: "../images/l6.svg",
+  },
+  
+]
+export const blogdata = [
+  {
+    id: 1,
+    title: "Deepanshi",
+    titlefull: "Morgan Stanley",
+    cover: "../images/b1.png",
+    // date: "JANUARY 12, 2024",
+    author:"~Deepanshi",
+    profile:"/images/15.jpg",
+  },
+  {
+    id: 2,
+    title: "Anvesh Gandotra",
+    titlefull:"Goldman Sachs",
+    cover: "../images/b2.png",
+    // date: "DECEMBER 26, 2023",
+    author:"~Anvesh Gandotra",
+    profile:"/images/18.jpg",
+  },
+  {
+    id: 3,
+    title: " Arav Jain",
+    titlefull:"Research Intern at IIT Roorkee ",
+    cover: "../images/b3.png",
+    // date: "NOVEMBER 27, 2023",
+    author:"~Arav Jain",
+    profile:"/images/25.jpg",
+  },
+  {
+    id: 4,
+    title: "Sameeksha",
+    titlefull:"BNY",
+    cover: "../images/b4.png",
+    // date: "OCTOBER 20, 2023",
+    author:"sameeksha",
+    profile:"/images/19.jpg",
+  },
+]
+export const seniorteam = [
+  {
+    id: 99,},
+  {
+    id: 1,
+    title: "Saransh Nijhawan",
+    cover: "../sc/1.jpg",
+    post: "PRESIDENT",
+    linkedin: "https://www.linkedin.com/in/saransh-nijhawan8142/",
+  },
+  {
+    id: 100,},
+  {
+    id: 2,
+    title: "Soumya Garg",
+    cover: "../sc/5.jpg",
+    post: "VICE PRESIDENT",
+    linkedin: "https://www.linkedin.com/in/soumya-garg-59919b312/",
+  },
+  {
+    id: 101,},
+  {
+    id: 3,
+    title: "Vedant Mangla",
+    cover: "../sc/3.jpg",
+    post: "VICE PRESIDENT",
+    linkedin: "https://www.linkedin.com/in/vedant-mangla-45053a314/",
+  },
+  {
+    id: 4,
+    title: "Yash Garg",
+    cover: "../sc/7.jpg",
+    post: "Treasurer",
+    linkedin: "https://www.linkedin.com/in/yash-garg-572888286/",
+  },
+  {
+    id: 5,
+    title: "Vedant Jindal",
+    cover: "../sc/8.jpg",
+    post: "Joint Treasurer",
+    linkedin: "https://www.linkedin.com/in/vedant-jindal-518650280/",
+  },
+  {
+    id: 6,
+    title: "Shubham Prasad",
+    cover: "../sc/9.jpg",
+    post: "General Secratary",
+    linkedin: "https://www.linkedin.com/in/shubham-prasad-4a2b1128a/",
+  },
+  {
+    id: 7,
+    title: "Krish Nitwal",
+    cover: "../sc/10.jpg",
+    post: "Head Of Operations",
+    linkedin: "https://www.linkedin.com/in/krish-nitwal-b777452b7/",
+  },
+  {
+    id:102,
+  },
+  {
+    id: 8,
+    title: "Rahul Thakur",
+    cover: "../sc/11.jpg",
+    post: "Head Of Operation",
+    linkedin: "https://www.linkedin.com/in/rahul-thakur-507163281/",
+  },
+  {
+    id:103,
+  },
+  {
+    id: 9,
+    title: "Palak jain",
+    cover: "../sc/6.jpg",
+    post: "Head Of Maths",
+    linkedin: "https://www.linkedin.com/in/palak-jain-768836212/",
+  },
+  {
+    id:104,
+  },
+  {
+    id:105,
+  },
+ {
+    id: 10,
+    title: "Shyam Veer",
+    cover: "../sc/12.jpg",
+    post: "Head Of Research",
+     linkedin: "https://www.linkedin.com/in/shyam-v-972ba1331/",
+  },
+]
+export const juniorteam = [
+  {
+    id: 1,
+    title: "Nimish Awasthi",
+    cover: "../sc/28.jpg",
+    post: "SIG HEAD",
+    linkedin:"",
+  },
+  {
+    id: 2,
+    title: "Krishiv Khanna",
+    cover: "../sc/24.jpg",
+    post: "TECHNICAL HEAD",
+    linkedin:"",
+  },
+  {
+    id: 3,
+    title: "Navya Gupta",
+    cover: "../sc/23.jpg",
+    post: "TECHNICAL HEAD",
+    linkedin:"",
+  },
+  {
+    id: 4,
+    title: "Shaurya Gaur",
+    cover: "../sc/15.jpg",
+    post: "DESIGN HEAD",
+    linkedin:"",
+  },
+  {
+    id: 5,
+    title: "Pratham Prakash",
+    cover: "../sc/14.jpg",
+    post: "DESIGN HEAD",
+    linkedin:"",
+  },
+  {
+    id: 6,
+    title: "Priyanshu Kumar",
+    cover: "../sc/13.jpg",
+    post: "DESIGN HEAD",
+    linkedin:"",
+  },
+  {
+    id: 7,
+    title: "Prashay Joon",
+    cover: "../sc/26.jpg",
+    post: "CORPORATE HEAD",
+    linkedin:"",
+  },
+  {
+    id: 8,
+    title: "Hanuv Garg",
+    cover: "../sc/27.jpg",
+    post: "CORPORATE HEAD",
+    linkedin:"",
+  },
+  {
+    id: 9,
+    title: "Shubham Yadav",
+    cover: "../sc/25.jpg",
+    post: "CORPORATE HEAD",
+    linkedin:"",
+  },
+  {
+    id: 10,
+    title: "Raju",
+    cover: "../sc/17.jpg",
+    post: "CONTENT HEAD",
+    linkedin:"",
+  },
+  {
+    id: 11,
+    title: "Sparsh Lohiya",
+    cover: "../sc/16.jpg",
+    post: "CONTENT HEAD",
+    linkedin:"",
+  },
+  {
+    id: 11,
+    title: "Bhavyam Mehta",
+    cover: "../sc/22.jpg",
+    post: "MEDIA HEAD",
+    linkedin:"",
+  },
+  {
+    id: 11,
+    title: "Prince aggarwal",
+    cover: "../sc/21.jpg",
+    post: "MEDIA HEAD",
+    linkedin:"",
+  },
+  {
+    id: 11,
+    title: "Gangesh Chopra",
+    cover: "../sc/19.jpg",
+    post: "PR HEAD",
+    linkedin:"",
+  },
+  {
+    id: 11,
+    title: "Keshav Jha",
+    cover: "../sc/20.jpg",
+    post: "PR HEAD",
+    linkedin:"",
+  },
+  {
+    id: 12,
+    title: "Vidant Panchal",
+    cover: "../sc/18.jpg",
+    post: "PR HEAD",
+    linkedin:"",
+  },
+]
